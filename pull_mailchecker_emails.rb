@@ -22,6 +22,8 @@ allow_listed_emails = %w[
   sony.com ticketmaster.com tulane.edu twitter.com whatsapp.com zendesk.com
   126.com 189.cn bigmir.net q.com rr.com sohu.com wo.com.cn yeah.net
   xmail.com
+  edu.my nus.edu.sg uhd.edu bryant.edu apeejay.edu californiacolleges.edu benilde.edu.ph marun.edu.tr
+  untels.edu.pe wzut.edu.cn blackpoolsixth.ac.uk dallas.gov hackney.gov.uk incirliova.bel.tr gra.gov.gy
 ]
 
 existing_emails = File.open("config/disposable_email_domains.txt") { |f| f.read.split("\n") }
